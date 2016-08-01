@@ -893,10 +893,12 @@ Zabbix sunucu ayrÄ±ntÄ±larÄ±nÄ± girin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_4.png?cache=)
 AyarlarÄ±nÄ±n bir Ã¶zetini gÃ¶zden geÃ§irin.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_5.png?cache=)
 YapÄ±landÄ±rma dosyasÄ±nÄ± indirin ve conf / dizini altÄ±ndaki yerleÅŸtirin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_6.png?cache=)
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/saving_zabbix.conf.png?cache=)
 Kurulumu bitirme
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_7.png?cache=)
@@ -997,7 +999,9 @@ Template OS Windows 'deki vm.memory.size\[total\] â€œFilesystemsâ€ 'den
 Bu bÃ¶lÃ¼mde nasÄ±l Zabbix'e giriÅŸ yapÄ±lacaÄŸÄ± ve sistem kullanÄ±cÄ±nÄ±n nasÄ±l kurulacaÄŸÄ±nÄ± Ã¶ÄŸreneceksiniz.
 
 LOGIN
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/login.png?cache=)
+
 Bu sayfa Zabbix "HoÅŸ Geldiniz" ekranÄ±dÄ±r. Bir Zabbix yetkili kullanÄ±cÄ±sÄ±nÄ±n oturum aÃ§mak iÃ§in ÅŸifre zabbix, kullanÄ±cÄ± adÄ± admin olarak giriÅŸ yapÄ±n.GiriÅŸ yaptÄ±ÄŸÄ±nÄ±zda, sayfanÄ±n saÄŸ alt kÃ¶ÅŸesindeki 'YÃ¶netici olarak baÄŸlandÄ±' yazÄ±sÄ±nÄ± gÃ¶receksiniz. YapÄ±landÄ±rma ve yÃ¶netim menÃ¼lerine eriÅŸim izni verilecektir.
 
 *Kaba kuvvet saldÄ±rÄ±larÄ±na karÅŸÄ± koruma*
@@ -1009,7 +1013,9 @@ BaÅŸarÄ±sÄ±z bir giriÅŸ denemesinin IP adresi baÅŸarÄ±lÄ± bir giri
 **KullanÄ±cÄ± Ekleme**
 
 KullanÄ±cÄ±lar hakkÄ±nda bilgi gÃ¶rÃ¼ntÃ¼lemek iÃ§in, Administration â†’ Users gidin ve aÃ§Ä±lÄ±r menÃ¼de Users seÃ§in.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/userlist.png?cache=)
+
 -   BaÅŸlangÄ±Ã§ta Zabbixde tanÄ±mlanan sadece iki kullanÄ±cÄ± var.
 
 -   'Admin' kullanÄ±cÄ± tam izinleri olan Zabbix superuser' dÄ±r. 'Guest' kullanÄ±cÄ± varsayÄ±lan kullanÄ±cÄ±dÄ±r. EÄŸer giriÅŸ yaptÄ±ysanÄ±z, 'guest' izinleriyle Zabbix'e eriÅŸebilirsiniz.
@@ -1017,21 +1023,31 @@ KullanÄ±cÄ±lar hakkÄ±nda bilgi gÃ¶rÃ¼ntÃ¼lemek iÃ§in, Administrati
 Yeni bir kullanÄ±cÄ± eklemek iÃ§in, 'Create user' Ã¼zerine tÄ±klayÄ±n.
 
 Yeni kullanÄ±cÄ± formunda, mevcut kullanÄ±cÄ± gruplarÄ±ndan birine kullanÄ±cÄ± gruplarÄ± eklediÄŸinizden emin olun, Ã¶rneÄŸin 'Network Administrators' .
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_user.png?cache=)
+
 VarsayÄ±lan olarak, yeni kullanÄ±cÄ±larÄ±n kendileri iÃ§in tanÄ±mlanmÄ±ÅŸ herhangi bir ortam var. Bir tane oluÅŸturmak iÃ§in, "Media" sekmesine gidin ve 'Add' 'e tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/add_media.png?cache=)
+
 Pop-up olarak, kullanÄ±cÄ±nÄ±n e-posta adresini girin.
 
 Medium aktif olduÄŸunda varsayÄ±lan olarak etkin olacak bir sÃ¼re belirtmelisiniz.AyrÄ±ca medium etkin olacaÄŸÄ± iÃ§in tetikleyici ÅŸiddet seviyeleri Ã¶zelleÅŸtirebilirsiniz, ama hepsini ÅŸimdilik etkin bÄ±rakabilirsiniz.
 
 Daha sonra kullanÄ±cÄ± Ã¶zelliklerinde 'Add' Ã¼zerine tÄ±klayÄ±n. Yeni kullanÄ±cÄ± kullanÄ±cÄ± listesinde gÃ¶rÃ¼ntÃ¼lenir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/userlist2.png?cache=)
+
 **Ä°zin Ekleme**
 
 VarsayÄ±lan olarak, yeni bir kullanÄ±cÄ± hosta eriÅŸmek iÃ§in hiÃ§bir izinleri yoktur. KullanÄ±cÄ± haklarÄ± vermek iÃ§in, Gruplar sÃ¼tunundaki kullanÄ±cÄ± grubuna tÄ±klayÄ±n (bu durumda - 'Network administrators''). Grup Ã¶zellikleri formunda, *Permissions* sekmesine gidin.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/1.9.7_group_permissions.png?cache=)
+
 Bu kullanÄ±cÄ± Linux sunucularÄ± grubuna eriÅŸimi sadece okuma izni vardÄ±r, bÃ¶ylece 'Read Only' liste kutusunda 'Add' e tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/add_permissions.png?cache=)
+
 Bu pop-up olarak, 'Linux servers' seÃ§eneÄŸinin yanÄ±ndaki onay kutusunu iÅŸaretleyin, ardÄ±ndan 'Select''i tÄ±klatÄ±n. Linux sunucular ilgili kutuda gÃ¶rÃ¼ntÃ¼lenir. KullanÄ±cÄ± grubu Ã¶zellikleri formunda Update'i tÄ±klatÄ±n.
 
 **4.2 Yeni Host**
@@ -1045,6 +1061,7 @@ Zabbix'de bir host izlemek istediÄŸiniz bir aÄŸlÄ± bir varlÄ±ktÄ±r. Za
 Zabbix'de yapÄ±landÄ±rÄ±lan bilgisayarlar hakkÄ±nda bilgi Configuration â†’ Hosts mevcuttur.Burada 'Zabbix sunucusu' olarak adlandÄ±rÄ±lan Ã¶nceden tanÄ±mlanmÄ±ÅŸ host vardÄ±r, ama biz baÅŸka ekleyerek Ã¶ÄŸrenmek istiyoruz.
 
 Yeni bir host eklemek iÃ§in, 'Create' 'e tÄ±klayÄ±n. Bu host yapÄ±landÄ±rma formu ile bize sunacak.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_host.png?cache=)
 
 **Host ismi**
@@ -1070,6 +1087,7 @@ BittiÄŸinde, 'Add' i tÄ±klatÄ±n. Yeni host, host listesinde gÃ¶rÃ¼nÃ�
 TÃ¼m Ã¶ÄŸeler ana bilgisayarlar etrafÄ±nda toplanmÄ±ÅŸtÄ±r. Bu yÃ¼zden Ã¶geleri yapÄ±landÄ±rmak iÃ§in **Configuration â†’ Hosts** gideriz ve oluÅŸturduÄŸumuz Ã¶geyi buluruz.
 
 Yeni hostun satÄ±rÄ±nda '0' sayÄ±sÄ±nÄ± gÃ¶stermesi gerekir. Linke tÄ±klayÄ±n ve ardÄ±ndan 'Cretae item' tÄ±klayÄ±n. Bu bir madde tanÄ±mlama formu ile bize sunacak.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_item.png?cache=)
 
 Bizim Ã¶rnek Ã¶ÄŸesi iÃ§in, gerekli bilgiler:
@@ -1089,7 +1107,9 @@ Burada SayÄ±sal (float) seÃ§in. Bu Ã¶zellik beklenen verinin biÃ§imini t
 DiÄŸer seÃ§enekler ÅŸimdilik varsayÄ±lan uygun olacaktÄ±r.
 
 BittiÄŸinde, Save 'i tÄ±klatÄ±n. Yeni item listesinde gÃ¶rÃ¼nmesi gerekir. Tam ne yapÄ±ldÄ±ÄŸÄ±nÄ± gÃ¶rmek iÃ§in listesinin Ã¼stÃ¼ndeki Details tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/1.9.7_item_created.png?cache=)
+
 **4.4 New Trigger**
 
 **Trigger ekleme**
@@ -1113,9 +1133,13 @@ E-mail ayarlarÄ±
 BaÅŸlangÄ±Ã§ta Zabbix birkaÃ§ Ã¶nceden tanÄ±mlanmÄ±ÅŸ bildirim teslimat yÃ¶ntemleri vardÄ±r. E-mail bunlardan biridir.
 
 E-mail ayarlarÄ±nÄ± yapÄ±landÄ±rmak iÃ§in Administration-&gt; Media types gidin ve Ã–nceden tanÄ±mlanmÄ±ÅŸ ortam tÃ¼rleri listesinde E-mail tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/media_types.png?cache=)
+
 Bu e-posta ayarlarÄ± tanÄ±m formu ile bize sunacak.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/media_type_email.png?cache=)
+
 OrtamÄ±nÄ±za uygun SMTP sunucusu, SMTP helo ve SMTP e-posta deÄŸerlerini ayarlayÄ±n.
 
 HazÄ±rsanÄ±z Save tÄ±klayÄ±n.
@@ -1125,13 +1149,17 @@ HazÄ±rsanÄ±z Save tÄ±klayÄ±n.
 New Action
 
 Bildirimleri iletmek Zabbix de en Ã¶nemli olaylardan biridir. Bu nedenle, kurulum iÃ§in bir bildirim, Configuration â†’ Actions gidin ve Create Action Ã¼zerine tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_action.png?cache=)
+
 Bu formda, eylem iÃ§in bir ad girin.
 
 Ã‡oÄŸu durumda, eÄŸer daha fazla Ã¶zel durum eklemezsek eylem 'Problem' iÃ§in 'OK' durumuna gelecektir.
 
 Biz eylemin ne yapmasÄ± gerektiÄŸini tanÄ±mlamamÄ±z gerekir. Yeni bir Ã§alÄ±ÅŸma ÅŸeklini aÃ§Ä±n, orada New Ã¼zerine tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_operation.png?cache=)
+
 Burada, kullanÄ±cÄ±larÄ± engellemek iÃ§in *Add* in the *Send* Ã¼zerine tÄ±klayÄ±n ve tanÄ±mladÄ±ÄŸÄ±nÄ±z kullanÄ±cÄ±yÄ± seÃ§in. *Send only* deÄŸeri olarak 'E-mail' seÃ§eneÄŸini seÃ§in. TamamladÄ±ÄŸÄ±nÄ±zda, Add Ã¼zerine tÄ±klayÄ±n.
 
 Hepsi basit bir olay yapÄ±landÄ±rmasÄ± iÃ§in, yani olay formunda Save'i tÄ±klatÄ±n.
@@ -1157,6 +1185,7 @@ Bu bÃ¶lÃ¼mde ÅŸablonun nasÄ±l kurulacaÄŸÄ±nÄ± Ã¶ÄŸreneceksiniz
 Template Ekleme
 
 Åablonlarla Ã§alÄ±ÅŸmaya baÅŸlamak iÃ§in, Ã¶ncelikle bir hesap oluÅŸturmanÄ±z gerekir. Bunu yapmak iÃ§in, Configuration â†’ Templates Create Ã¼zerine tÄ±klayÄ±n. Bu ÅŸablon yapÄ±landÄ±rma formu ile bize sunacak.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_template.png?cache=)
 Gerekli parametreler:
 
@@ -1168,7 +1197,9 @@ Groups:
 SaÄŸ taraf seÃ§me kutusundan bir veya birkaÃ§ gruplarÄ± seÃ§mek ve bunlarÄ± taÅŸÄ±mak iÃ§in selectbox 'gruplarÄ±n iÃ§inde' tÄ±klayÄ±n. Åablon bir gruba ait olmalÄ±dÄ±r.
 
 BittiÄŸinde, Save 'i tÄ±klatÄ±n. Yeni ÅŸablon ÅŸablonlar listesinde gÃ¶rÃ¼nÃ¼r olmalÄ±dÄ±r.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/template_list.png?cache=)
+
 GÃ¶rdÃ¼ÄŸÃ¼nÃ¼z gibi, ÅŸablon var, ama o hiÃ§bir ÅŸey tutmaz- hiÃ§bir Ã¼rÃ¼n, tetikler veya diÄŸer varlÄ±klar.
 
 **Åablona item ekleme**
@@ -1181,13 +1212,15 @@ GÃ¶rdÃ¼ÄŸÃ¼nÃ¼z gibi, ÅŸablon var, ama o hiÃ§bir ÅŸey tutmaz- hi
 
 -   Ã–ÄŸeyi kopyalamak iÃ§in ÅŸablonu seÃ§in.
 
--   Copy tÄ±klayÄ±n.
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/copy_to_template.png?cache=)
+
+-   Copy tÄ±klayÄ±n.
 Åimdi Configuration â†’ Template gittiÄŸinizde, 'New Template' iÃ§inde yeni bir Ã¶ÄŸe olmalÄ±dÄ±r.
 
 **5.Zabbix CihazÄ±**
 
 BaÅŸlamak iÃ§in, cihazÄ± boot etmek ve DHCP Ã¼zerinden aldÄ±ÄŸÄ± IP adresinden tarayÄ±cÄ±nÄ±zÄ± iÅŸaretlemektedir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/zabbix_appliance_booting_2.4.png?cache=)
   Booting Zabbix appliance
   --------------------------
@@ -1364,7 +1397,9 @@ Zabbix sunucusu aÅŸaÄŸÄ±dakilerin desteÄŸi ile derlenmiÅŸ:
 -   SSH2;
 
 -   IPv6.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/appliance_webmon_2.4.png?cache=)
+
   Zabbix appliance monitoring own web frontend
   ----------------------------------------------
 
@@ -1432,7 +1467,9 @@ Zabbix Ã¶nyÃ¼z olarak bir dizi yapÄ±landÄ±rmak iÃ§in aÅŸaÄŸÄ±dak
 -   Host parametrelerini girin.
 
 Host sekmesi genel host Ã¶zelliklerini iÃ§erir:
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/host_a.png?cache=)
+
   -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Parameter**          **Description**
   ---------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -1478,8 +1515,10 @@ Zabbix Ã¶nyÃ¼zde host grubu yapÄ±landÄ±rmak iÃ§in aÅŸaÄŸÄ±dakile
 
 -   Create tÄ±klatÄ±n.
 
--   Grup parametrelerini girin
+-   Grup parametrelerini girin.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/host_group.png?cache=)
+
   **Parameter**   **Description**
   --------------- ------------------------------------------------------------------------------------
   *Group name*    Enter a unique host group name. The name must be unique within a Zabbix node.
@@ -1498,7 +1537,9 @@ BazÄ± host kitle gÃ¼ncelleme iÃ§in aÅŸaÄŸÄ±dakileri yapÄ±n:
 -   GÃ¼ncellemek iÃ§in Ã¶zniteliklerin onay kutularÄ±nÄ± iÅŸaretleyin.
 
 -   Nitelikler iÃ§in yeni deÄŸerleri girin ve Kaydet Ã¼zerine tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/item_mass_update.png?cache=)
+
 6.2 Items
 
 6.2.1 Item OluÅŸturma
@@ -1514,7 +1555,9 @@ Zabbix Ã¶nyÃ¼z bir Ã¶ÄŸeyi oluÅŸturmak iÃ§in aÅŸaÄŸÄ±dakileri 
 -   Ã–genin parametreleri girin.
 
 YapÄ±landÄ±rma
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/item.png?cache=)
+
 > 6.2.2 Item Ã‡eÅŸitleri
 >
 > Item Ã§eÅŸitleri Zabbix - Zabbix agent, Simple checks, SNMP, Zabbix internal, IPMI, JMX monitoring etc tarafÄ±ndan saÄŸlanan kontrollerin bir tÃ¼rÃ¼dÃ¼r.
@@ -1714,6 +1757,7 @@ KulanÄ±cÄ± yapÄ±landÄ±rmasÄ± iÃ§in:
 Genel Ã–zellikler
 
 KullanÄ±cÄ± sekmesi genel kullanÄ±cÄ± Ã¶zelliklerini iÃ§erir:
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/1.9.9_user.png?cache=)
 
   -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -1815,12 +1859,15 @@ YapÄ±landÄ±rma
 IT hizmetlerini yapÄ±landÄ±rmak iÃ§in *Configuration â†’ IT services* gidin.
 
 Bu ekranda size izlenen altyapÄ± bir hiyerarÅŸi inÅŸa edebilirsiniz. Ãœst dÃ¼zey ana hizmet 'root' dur. Onlara alt dÃ¼zey ana hizmet ve daha sonra tek tek dÃ¼ÄŸÃ¼mlerin ekleyerek aÅŸaÄŸÄ±ya doÄŸru hiyerarÅŸisi oluÅŸturabilirsiniz.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/1.9.9_itservice_add.png?cache=)
+
 Buna hizmet eklemek veya hizmeti dÃ¼zenlemek iÃ§in bir hizmete tÄ±klayÄ±n. Hizmet niteliklerini dÃ¼zenlendiÄŸi yerde bir form gÃ¶rÃ¼ntÃ¼lenir.
 
 IT Hizmetlerini YapÄ±landÄ±rma
 
 Servis sekmesi genel hizmet niteliklerini iÃ§erir:
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/1.9.9_itservice.png?cache=)
 
   --------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -1885,12 +1932,17 @@ Sonra, bir web senaryo yapÄ±landÄ±rmak iÃ§in:
 -   Formda senaryo parametreleri girin.
 
 Senaryo sekmesi bir web senaryosunun genel parametrelerini yapÄ±landÄ±rmak iÃ§in izin verir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/scenario.png?cache=)
+
 AdÄ±mlar sekmesi web senaryo adÄ±mlarÄ±nÄ± yapÄ±landÄ±rmak iÃ§in izin verir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/scenario2.png?cache=)
+
 AdÄ±mlarÄ± YapÄ±landÄ±rma
 
 Bir web senaryo adÄ±m eklemek iÃ§in, *Add* in the *Steps* tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/config/scenario_step.png?cache=)
 
 8.1 Web Ä°zleme Ã–geleri
@@ -1974,6 +2026,7 @@ Yeni bir web senaryosunu ekleyin.
 Zabbix web arayÃ¼zÃ¼ izlemek iÃ§in bir senaryo katacak. Ve senaryo bir dizi adÄ±m Ã§alÄ±ÅŸtÄ±racak.
 
 Configuration-&gt;Web gidin, Create Scenario tÄ±klayÄ±n.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_monitoring/new_scenario.png?cache=)
 
 AdÄ±m 3
@@ -1987,9 +2040,13 @@ AdÄ±m 4
 BitmiÅŸ web izleme senaryosunu kaydedin.
 
 Uygulamalar ve baÄŸlantÄ±lÄ± senaryolar listesi Monitoring â†’ Web gÃ¶rÃ¼necektir:
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_monitoring/web_checks.png?cache=)
+
 Daha ayrÄ±ntÄ±lÄ± istatistikleri gÃ¶rmek iÃ§in senaryo adÄ±nÄ± tÄ±klayÄ±n:
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_monitoring/scenario_details.png?cache=)
+
 **9.BakÄ±m**
 
 Zabbix ana bilgisayarlar ve ana makine gruplarÄ± iÃ§in bakÄ±m sÃ¼relerini tanÄ±mlayabilirsiniz. Ä°ki bakÄ±m tÃ¼rÃ¼ vardÄ±r - veri toplama ve hiÃ§bir veri toplama.
@@ -2044,7 +2101,9 @@ Global regular expression oluÅŸturmak iÃ§in:
 -   *Regular expressions seÃ§in*
 
 -   *New regular expression tÄ±klayÄ±n.*
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/regular_expressions/regexp_expr.png?cache=)
+
 DÃ¼zenli ifade adÄ±nÄ± ayarlayÄ±n. Herhangi bir Unicode karakter adÄ± verilir.
 
 **11.Event Acknownlegment**
@@ -2056,6 +2115,7 @@ Problemlerin onay durumu *Monitoring â†’ Events gÃ¶rÃ¼ntÃ¼lenir.*
 Ack sÃ¼tunu iÃ§eren ya 'evet' ya da 'HayÄ±r', sÄ±rasÄ±yla bir kabul ya da onaylanmayan sorunu gÃ¶steren olarak gÃ¶rÃ¼ntÃ¼lenir. Bir 'evet' de bugÃ¼ne kadar sorunun yorumlarÄ±n sayÄ±sÄ±nÄ± gÃ¶steren, parantez iÃ§inde onunla bir sayÄ± olarak gÃ¶sterilebilir.
 
 Her ikisi de 'Evet' ve 'HayÄ±r' baÄŸlantÄ±larÄ± vardÄ±r. TÄ±klanÄ±nca onay ekranÄ±na gÃ¶tÃ¼recektir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/acknowledges/ack.png?cache=)
 
 **12.Configuration export/import**
@@ -2163,7 +2223,9 @@ Host ve hizmetlerini keÅŸfetmek iÃ§in Zabbix tarafÄ±ndan kullanÄ±lan bir
 -   Disvovery kural nitelikleri dÃ¼zenleme
 
 Kural Nitelikleri
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/discovery/network_discovery/d_rule.png?cache=)
+
 13.2 Aktif agent auto-registration
 
 Sunucu izlemeye baÅŸladÄ±ÄŸÄ±nda, aktif Zabbix agent auto registration izin vermek mÃ¼mkÃ¼ndÃ¼r. Bu ÅŸekilde yeni ana sunucu Ã¼zerinde manuel ÅŸekilde yapÄ±landÄ±rmadan izlenmesi iÃ§in eklenebilir.
@@ -2219,6 +2281,7 @@ Zabbix Proxy iÃ§in kullanÄ±labilir:
 -   Zabbix sunucusunu boÅŸaltmak
 
 -   DaÄŸÄ±tÄ±lmÄ±ÅŸ izleme bakÄ±mÄ±nÄ± kolaylaÅŸtÄ±rmak
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/proxies/proxy.png?cache=)
 
 Proxy Zabbix sunucuya TCP baÄŸlantÄ±sÄ± gerektirir. YalnÄ±zca bir gÃ¼venlik duvarÄ± kuralÄ± yapÄ±landÄ±rmak iÃ§in ihtiyaÃ§ olarak bu ÅŸekilde bir gÃ¼venlik duvarÄ± etrafÄ±nda almak daha kolaydÄ±r.
@@ -2272,6 +2335,7 @@ Proxy ekleme
 Host YapÄ±landÄ±rmasÄ±
 
 Host proxy alanÄ±nÄ±n izleyerek, ana bilgisayar yapÄ±landÄ±rma ÅŸeklinde bir proxy tarafÄ±ndan takip edilmesi gerektiÄŸini belirtebilirsiniz.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/proxies/proxy_set.png?cache=)
 
 14.2 Nodes
@@ -2356,6 +2420,7 @@ define('ZBX\_DENY\_GUI\_ACCESS',1);
   ---------------------------------------------------------------------------------------------------------------------
 
 BakÄ±m modunda iken Zabbix Ã¶nyÃ¼z eriÅŸmeye Ã§alÄ±ÅŸÄ±rken aÅŸaÄŸÄ±daki ekran gÃ¶rÃ¼ntÃ¼lenecektir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/frontend_maintenance.png?cache=)
 
 15.3 User Profile
@@ -2373,25 +2438,31 @@ https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/1.9.7_profi
 Monitoring â†’ Overview bÃ¶lÃ¼mÃ¼ tetikleyici durumlarÄ±nÄ± gÃ¶zden geÃ§irmek ve tek seferde Ã§eÅŸitli bilgisayarlar iÃ§in verileri karÅŸÄ±laÅŸtÄ±rmak iÃ§in izin verir.
 
 AÅŸaÄŸÄ±daki ekran gÃ¶rÃ¼ntÃ¼sÃ¼nde bilgi yatay gÃ¶rÃ¼ntÃ¼lenir ve tetik durumlar renkli bloklar olarak gÃ¶rÃ¼ntÃ¼lenir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview2.png?cache=)
 
 Bir sonraki ekran gÃ¶rÃ¼ntÃ¼sÃ¼nde bilgi dikey olarak gÃ¶rÃ¼ntÃ¼lenir ve veriler gÃ¶rÃ¼ntÃ¼lenir:
+
 https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview1.png?cache=
 Hem tetik bloklarÄ± hem de veri Ã¶ÄŸeleri baÄŸlantÄ±lar olarak gÃ¶sterilir. Bir tetikleyici blok Ã¼zerine tÄ±klarsanÄ±z tetikleyici olay ve son deÄŸerler listesine eriÅŸebilirsiniz. Veri parÃ§asÄ± Ã¼zerinde tÄ±klarsanÄ±z Ã¶nceden tanÄ±mlanmÄ±ÅŸ sÃ¼re veya 500 son deÄŸer iÃ§in bazÄ± grafikler eriÅŸebilirsiniz:
-https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview_links1.png?cache=
+
+![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview_links1.png?cache=)
+
 15.4.2 Inventory
 
 *Inventory â†’ Overview bÃ¶lÃ¼mÃ¼* host envanter verilerinin genel bakÄ±ÅŸ yollarÄ±nÄ± saÄŸlar.
 
 GÃ¶rÃ¼ntÃ¼lenme iÃ§in, bir ana makine grubunu (veya tÃ¼m gruplar) ve verileri gÃ¶rÃ¼ntÃ¼lemek iÃ§in envanter alanÄ± seÃ§in. SeÃ§ilen alanÄ±n her giriÅŸ tekabÃ¼l host sayÄ±sÄ± gÃ¶rÃ¼ntÃ¼lenir.
-https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/inventory_overview.png?cache=
 
-https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/inventory_hosts.png?cache=
+![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/inventory_overview.png?cache=)
+
+![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/inventory_hosts.png?cache=)
 
 
 15.4.3 Reports
 
 *Reports â†’ Status* anahtar sistemi verilerinin Ã¶zeti gÃ¶rÃ¼ntÃ¼lenir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/report_status.png?cache=)
 
 15.6 Global Search
