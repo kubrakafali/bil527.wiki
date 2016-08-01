@@ -880,16 +880,22 @@ Msgfmt gereken gettext paketinden yararlanÄ±r.
 TarayÄ±cÄ±nÄ±zda Zabbix URL: http: // &lt;server\_ip\_or\_name&gt; / Zabbix aÃ§Ä±n.
 
 Ã–nyÃ¼z kurulum sihirbazÄ±nÄ±n ilk ekranÄ±nÄ± gÃ¶receksiniz.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_1.png?cache=)
 TÃ¼m yazÄ±lÄ±m Ã¶nkoÅŸullarÄ± yerine getirildiÄŸinden emin olun.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_2.png?cache=)
+
 VeritabanÄ±na baÄŸlanmak iÃ§in ayrÄ±ntÄ±larÄ± girin. Zabbix veritabanÄ± zaten oluÅŸturulmasÄ± gerekir.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_3.png?cache=)
 Zabbix sunucu ayrÄ±ntÄ±larÄ±nÄ± girin.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_4.png?cache=)
 AyarlarÄ±nÄ±n bir Ã¶zetini gÃ¶zden geÃ§irin.
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_5.png?cache=)
 YapÄ±landÄ±rma dosyasÄ±nÄ± indirin ve conf / dizini altÄ±ndaki yerleÅŸtirin.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_6.png?cache=)
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/saving_zabbix.conf.png?cache=)
 Kurulumu bitirme
