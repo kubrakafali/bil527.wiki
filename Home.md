@@ -900,7 +900,9 @@ YapÄ±landÄ±rma dosyasÄ±nÄ± indirin ve conf / dizini altÄ±ndaki yerleÅ
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_6.png?cache=)
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/saving_zabbix.conf.png?cache=)
+
 Kurulumu bitirme
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_7.png?cache=)
 Zabbix Ã¶nyÃ¼z hazÄ±r! VarsayÄ±lan kullanÄ±cÄ± adÄ± admin, ÅŸifre zabbix .
 
@@ -2470,7 +2472,9 @@ GÃ¶rÃ¼ntÃ¼lenme iÃ§in, bir ana makine grubunu (veya tÃ¼m gruplar) ve v
 Zabbix Ã¶nyÃ¼zÃ¼ Ã§eÅŸitli kuruluÅŸlarda aramak mÃ¼mkÃ¼ndÃ¼r. Arama giriÅŸ kutusu saÄŸ Ã¼st kÃ¶ÅŸede yer alÄ±r. Arama enter tuÅŸuna basarak veya arama butonuna basarak baÅŸlatÄ±labilir.
 
 Girilen string ile baÅŸlayan bir dizi varsa, aÅŸaÄŸÄ±daki tÃ¼m listele belirecektir:
+
 ![Global Search](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/global_search_dropdown.png?cache=)
+
 Entities Search
 
 KiÅŸiler ve Ã¶zellikleri aramak mÃ¼mkÃ¼ndÃ¼r:
