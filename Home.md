@@ -30,7 +30,7 @@
 
  **15.WEB ARAYÜZÜ**
 
- **16.KAYNAKÇA **
+ **16.KAYNAKÇA**
 
 
 
@@ -494,21 +494,35 @@ Başlangıç Aşaması:
 
   gd          2.0 or later      PHP GD uzantısı PNG görüntüleri (--with-png-dir), JPEG (--with-jpeg-dir) görüntüler ve FreeType 2 (--with-freetype-dir) desteklemesi gerekir .
   ----------- ----------------- ------------------------------------------------------------------------------------------------------------------------------------------------
-  bcmath                        php-bcmath (*--enable-bcmath*)
-  ctype                         php-ctype (*--enable-ctype*)
-  libXML      2.6.15 or later   php-xml veya php5-dom distribitörü tarafından ayrı bir paket olarak sağlanır
-  xmlreader                     php-xmlreader distribitörü tarafından ayrı bir paket olarak sağlanır.
-  xmlwriter                     php-xmlwriter distribitörü tarafından ayrı bir paket olarak sağlanır.
-  session                       php-session distribitörü tarafından ayrı bir paket olarak sağlanır.
-  socket                        php-net-socket (*--enable-sockets*).Kullanıcı komut desteği için gerekli
-  mbstring                      php-mbstring (*--enable-mbstring*)
-  gettext                       php-gettext (--with-gettext). Çalışmak için çeviriler gereklidir.
-  ldap                          php-ldap. LDAP kimlik önyüz kullanılması durumunda sadece gerekli.
-  Ibm\_db2                      Ibm\_db2 Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
-  mysqli                        MySQL Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
-  oci8                          Oracle Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
-  pgsql                         PostgreSQL Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
-  sqlite3                       SQLite Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
+  bcmath                           php-bcmath (*--enable-bcmath*)
+
+  ctype                            php-ctype (*--enable-ctype*)
+
+  libXML      2.6.15 or later      php-xml veya php5-dom distribitörü tarafından ayrı bir paket olarak sağlanır
+
+  xmlreader                        php-xmlreader distribitörü tarafından ayrı bir paket olarak sağlanır.
+
+  xmlwriter                        php-xmlwriter distribitörü tarafından ayrı bir paket olarak sağlanır.
+
+  session                          php-session distribitörü tarafından ayrı bir paket olarak sağlanır.
+
+  socket                           php-net-socket (*--enable-sockets*).Kullanıcı komut desteği için gerekli
+
+  mbstring                         php-mbstring (*--enable-mbstring*)
+
+  gettext                          php-gettext (--with-gettext). Çalışmak için çeviriler gereklidir.
+
+  ldap                             php-ldap. LDAP kimlik önyüz kullanılması durumunda sadece gerekli.
+
+  Ibm\_db2                         Ibm\_db2 Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
+
+  mysqli                           MySQL Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
+
+  oci8                             Oracle Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
+
+  pgsql                            PostgreSQL Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
+
+  sqlite3                          SQLite Zabbix arka uç veritabanı olarak kullanıldığında gereklidir.
 
 *İstemci tarafında Web Tarayıcı*
 
@@ -603,7 +617,7 @@ Zabbix SIA Red Hat Enterprise Linux, Debian ve Ubuntu LTS resmi RPM ve DEB paket
 
 Paket dosyaları repo.zabbix.com mevcuttur. yum ve apt depoları da sunucu üzerinde bulunmaktadır. Zabbix yüklemek için adım-adım tutorial burada sağlanır.
 
-### *Red Hat Enterprise Linux / CentOS*
+*Red Hat Enterprise Linux / CentOS*
 
 Desteklenen platformlar:RHEL 5, RHEL 6, RHEL 7, Oracle Linux 5, Oracle Linux 6, Oracle Linux 7, CentOS 5, CentOS 6, CentOS 7
 
@@ -613,11 +627,11 @@ Depo yapılandırma paketini yükleyin. Bu paket yum yapılandırma dosyaların�
 
 Zabbix 2.4 for RHEL5, Oracle Linux 5, CentOS 5:
 
-\#rpm â€“ivh <http://repo.zabbix.com/zabbix/2.4/rhel/5/x86_64/zabbix-release-2.4-1.el5.noarch.rpm>
+\#rpm -ivh <http://repo.zabbix.com/zabbix/2.4/rhel/5/x86_64/zabbix-release-2.4-1.el5.noarch.rpm>
 
 Zabbix 2.4 for RHEL6, Oracle Linux 6, CentOS 6:
 
-\#rpm â€“ivh <http://repo.zabbix.com/zabbix/2.4/rhel/6/x86_64/zabbix-release-2.4-1.el6.noarch.rpm>
+\#rpm -ivh <http://repo.zabbix.com/zabbix/2.4/rhel/6/x86_64/zabbix-release-2.4-1.el6.noarch.rpm>
 
 Zabbix 2.4 for RHEL7, Oracle Linux 7, CentOS 7:
 
@@ -1236,26 +1250,27 @@ Gördüğünüz gibi, şablon var, ama o hiçbir şey tutmaz- hiçbir ürün, te
 Başlamak için, cihazı boot etmek ve DHCP üzerinden aldığı IP adresinden tarayıcınızı işaretlemektedir.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/zabbix_appliance_booting_2.4.png?cache=)
-Booting Zabbix appliance
+
+*Booting Zabbix appliance*
 --------------------------
 
 Zabbix cihaz sürümleri aşağıdaki OpenSUSE sürümleri dayanmaktadır:
 
 -------------------------------------------------------------
-**Zabbix appliance version**       **OpenSUSE version**
+**Zabbix appliance version**               **OpenSUSE version**
 ------------------------------     ----------------------
 
 
 ---------------------------------- --------------------------
-**2.0.0**                          **12.1**
+**2.0.0**                                   **12.1**
 
-**2.0.2**                          **12.1**
+**2.0.2**                                   **12.1**
 
-**2.0.3**                          **12.1**
+**2.0.3**                                   **12.1**
 
-**2.0.4**                          **12.4**
+**2.0.4**                                   **12.4**
 
-**2.0.5**                          **12.4**
+2.0.5                                        12.4
 -------------------------------------------------------------
 
 Aşağıdaki formatlarda mevcuttur:
@@ -1414,8 +1429,9 @@ Zabbix sunucusu aşağıdakilerin desteği ile derlenmiş:
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/appliance_webmon_2.4.png?cache=)
 
-Zabbix appliance monitoring own web frontend
+*Zabbix appliance monitoring own web frontend*
 ----------------------------------------------
+
 
 6. İsimlendirme, Başlatma ve Diğer Scriptler
 
@@ -1630,10 +1646,10 @@ Yapılandırma
 ---------------------------------------------------------------------------------------------------------------------------------------
 **Parameter**   **Description**
 --------------- -----------------------------------------------------------------------------------------------------------------------
-**Key**         Unique item key. The \[\*\] defines that this key accepts parameters within the brackets.\
-		Parameters are given when configuring the item.
+Key                       Unique item key. The \[\*\] defines that this key accepts parameters within the brackets.\
+		          Parameters are given when configuring the item.
 
-**Command**    Command to be executed to evaluate value of the key.Use positional references $1…$9 to refer to the respective parameter in the item key. Zabbix parses the parameters enclosed in [ ] of the item key and substitutes $1,…,$9 in the command accordingly. $0 will be substituted by the original command (prior to expansion of $0,…,$9) to be run.
+Command                   Command to be executed to evaluate value of the key.Use positional references $1…$9 to refer to the respective parameter in the item key. Zabbix parses the parameters enclosed in [ ] of the item key and substitutes $1,…,$9 in the command accordingly. $0 will be substituted by the original command (prior to expansion of $0,…,$9) to be run.
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 6.3 Tetikleyiciler
@@ -1733,18 +1749,18 @@ Template oluşturmak için bunları yapın:
 Şablon Nitelikleri:
 
 -------------------------------------------------------------------------------------------
-**Parameter**       **Description**
+**Parameter**                **Description**
 ------------------- -----------------------------------------------------------------------
-*Template name*     Unique template name.
+Template name                     Unique template name.
 
-*Visible name*      If you set this name, it will be the one visible in lists, maps, etc.
+Visible name                      If you set this name, it will be the one visible in lists, maps, etc.
 
-*Groups*            Host/template groups the template belongs to.
+Groups                            Host/template groups the template belongs to.
 
-*New group*         A new group can be created to hold the template.\
-		    Ignored, if empty.
+New group                         A new group can be created to hold the template.\
+		                  Ignored, if empty.
 
-*Hosts/Templates*   List of hosts/templates the template is applied to.
+Hosts/Templates                   List of hosts/templates the template is applied to.
 -------------------------------------------------------------------------------------------
 
 6.6 Kullanıcılar ve Kullanıcı Grupları
@@ -1801,7 +1817,7 @@ Kullanıcı sekmesi genel kullanıcı özelliklerini içerir:
 
 *Rows per page*                  You can determine how many rows per page will be displayed in lists.
 
-*URL (after login)*              You can make Zabbix to transfer you to a specific URL after successful login, for example, the status of triggers page.
+URL (after login)                You can make Zabbix to transfer you to a specific URL after successful login, for example, the status of triggers page.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Kullanıcı Medyası
@@ -1903,7 +1919,7 @@ trigger name - linked to the trigger, thus depends on the trigger status\
 Services of the lowest level must be linked to triggers. (Otherwise their state will not be represented accurately.)\
 When triggers are linked, their state prior to linking is not counted.
 
-*Sort order*                     Sort order for display, lowest comes first.
+Sort order                       Sort order for display, lowest comes first.
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Bağımlılıklar sekmesi hizmetleri içeren hizmete bağlıdır. Yapılandırılmış olanlardan bir hizmet eklemek için Ekle üzerine tıklayın.
