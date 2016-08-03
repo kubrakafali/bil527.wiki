@@ -1,36 +1,36 @@
 **ZABBIX KURULUM VE KULLANIM KILAVUZU**
 
-**1.GİRİŞ**
+ **1.GİRİŞ**
 
-**2.ZABBIX KAVRAMLARI**
+ **2.ZABBIX KAVRAMLARI**
 
-**3.KURULUM** 
+ **3.KURULUM** 
 
-**4.HIZLI BAŞLANGIÇ** 
+ **4.HIZLI BAŞLANGIÇ** 
 
-**5.ZABBIX CİHAZI**
+ **5.ZABBIX CİHAZI**
 
-**6.YAPILANDIRMA** 
+ **6.YAPILANDIRMA** 
 
-**7.IT HİZMETLERİ** 
+ **7.IT HİZMETLERİ** 
 
-**8.WEB İZLEME**
+ **8.WEB İZLEME**
 
-**9.BAKIM** 
+ **9.BAKIM** 
 
-**10.DÜZENLİ İFADELER**
+ **10.DÜZENLİ İFADELER**
 
-**11.OLAY ONAYLAMA**
+ **11.OLAY ONAYLAMA**
 
-**12.YAPILANDIRMA EXPORT/IMPORT**
+ **12.YAPILANDIRMA EXPORT/IMPORT**
 
-**13.KEŞİF**
+ **13.KEŞİF**
 
-**14.DAĞITIK İZLEME**
+ **14.DAĞITIK İZLEME**
 
-**15.WEB ARAYÜZÜ**
+ **15.WEB ARAYÜZÜ**
 
-**16.KAYNAKÇA **
+ **16.KAYNAKÇA **
 
 
 
@@ -54,7 +54,7 @@ Kurulum ve Hızlı Başlangıç bölümleri Zabbix'e başlamak için yardımcı 
 
 Yapılandırma bu kılavuzda yer alan en büyük ve daha önemli bölümlerinden biridir. Ortamınızı izlemek için Zabbix kurmak konusunda birden fazla gerekli tavsiyeler içerir.
 
-IT hizmetleri bölümleri izleme ortamının üst düzey genel görünümü için Zabbix'in nasıl kullanılacğının hakkında detay verir.
+IT hizmetleri bölümleri izleme ortamının üst düzey genel görünümü için Zabbix'in nasıl kullanılacağının hakkında detay verir.
 
 Web izleme web sitelerinin kullanılabilirliğini izlemesini öğrenmek için yardımcı olmalıdır.
 
@@ -152,7 +152,7 @@ Zabbix tek bir paket özelliklerin çok sayıda sunan, son derece entegre ağ iz
 
 -Kontrolleri gruplandırma
 
--Şablonlar diğer şablonları devralabilir
+-Şablonlar diğer şablonları devralabilir.
 
 *Ağ bulma*
 
@@ -332,9 +332,9 @@ Zabbix sunucusu ile aşağıdaki komut satırı parametreleri kullanabilirsiniz:
 
 Komut satırı parametreleri örnekleri:
 
-shell&gt; zabbix\_server -c /usr/local/etc/zabbix\_server.confshell&gt; zabbix\_server â€“help
+shell&gt; zabbix\_server -c /usr/local/etc/zabbix\_server.confshell&gt; zabbix\_serve-help
 
-shell&gt; zabbix\_server â€“V
+shell&gt; zabbix\_server -V
 
 **Çalışma Süresi Kontrolü**
 
@@ -773,7 +773,7 @@ useradd -g zabbix zabbix
 
 Ayrı bir kullanıcı hesabının Zabbix frontend kurulumu için gerekli değildir.
 
-Zabbix sunucu ve agent aynı makinede çalışırsa, agent çalıştırmaktansa sunucusu çalıştırmak için farklı bir kullanıcı kullanılması tavsiye edilir. Her ikisi de aynı kullanıcı olarak çalıştırılır. Aksi takdirde, agent , örneğin, veritabanı şifre sunucu yapılandırma dosyası ve herhangibir admin kullanıcısına erişebilirsiniz.
+Zabbix sunucu ve agent aynı makinede çalışırsa, agent çalıştırmaktansa sunucusu çalıştırmak için farklı bir kullanıcı kullanılması tavsiye edilir. Her ikisi de aynı kullanıcı olarak çalıştırılır. Aksi takdirde, agent , örneğin, veritabanı şifre sunucu yapılandırma dosyası ve herhangi bir admin kullanıcısına erişebilirsiniz.
 
 1.3 Zabbix veritabanı oluşturma
 
@@ -833,7 +833,7 @@ Eğer küçük bir kurulum (en fazla on tane izlenilen host) varsa, parametreler
 
 -   Bir Zabbix proxy yüklediyseniz, /usr/local/etc/zabbix\_proxy.conf proxy yapılandırma dosyasını düzenlemek
 
-Sunucunun IP adresini ve proxy sunucu adınının(sunucunun bilinmesi gerekir) yanı sıra, veritabanı adı, kullanıcı ve şifre belirtmelisiniz.
+Sunucunun IP adresini ve proxy sunucu adının(sunucunun bilinmesi gerekir) yanı sıra, veritabanı adı, kullanıcı ve şifre belirtmelisiniz.
 
 1.7 Daemonds başlama
 
@@ -931,11 +931,11 @@ Bu çok önemli bir adımdır. Veritabanının yedeği olduğundan emin olun. Y�
 
 Zabbix ikililer, yapılandırma dosyaları ve PHP dosyalarının bir yedek kopyasını yapın.
 
-4\. Yeni sunucu ikililer yükleme
+4. Yeni sunucu ikililer yükleme
 
 Önceden derlenmiş ikililer kullanabilir veya kendiniz derleyin.
 
-5\. Sunucu yapılandırma parametreleri değerlendirme
+5. Sunucu yapılandırma parametreleri değerlendirme
 
 zabbix\_server.conf 'un bazı parametreleri 2,2 sürümündekinden değişmiş olabilir, yeni parametreler eklendi. Onları gözden geçirmek isteyebilirsiniz.
 
@@ -999,11 +999,11 @@ Düğüm tabanlı dağıtık izleme kaldırılması nedeniyle, çeşitli değiş
 
 Şablon Değişiklikleri 2.4.5
 
-Değer türü Template OS AIX \[kthr, b\] 'de system.stat \[kthr, r\] system.stat\[kthr,b\] için “Numeric (unsigned)â€ 'dan “Numeric (float)â€ olarak değiştirildi. Her iki ürün de "Performans" uygulaması eklenmiştir.
+Değer türü Template OS AIX \[kthr, b\] 'de system.stat \[kthr, r\] system.stat\[kthr,b\] için “Numeric (unsigned) 'dan “Numeric (float) olarak değiştirildi. Her iki ürün de "Performans" uygulaması eklenmiştir.
 
 Şablon Değişiklikleri 2.4.7
 
-Template OS Windows 'deki vm.memory.size\[total\] “Filesystemsâ€ 'den “Memoryâ€ 'e taşındı.
+Template OS Windows 'deki vm.memory.size\[total\] “Filesystems 'den “Memory 'e taşındı.
 
 **4.Hızlı Başlangıç**
 
@@ -1023,7 +1023,7 @@ Başarısız bir giriş denemesinin IP adresi başarılı bir girişten sonra g�
 
 **Kullanıcı Ekleme**
 
-Kullanıcılar hakkında bilgi görüntülemek için, Administration â†’ Users gidin ve açılır menüde Users seçin.
+Kullanıcılar hakkında bilgi görüntülemek için, Administration -> Users gidin ve açılır menüde Users seçin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/userlist.png?cache=)
 
@@ -1069,7 +1069,7 @@ Zabbix'de bir host izlemek istediğiniz bir ağlı bir varlıktır. Zabbix'de ho
 
 **Host ekleme**
 
-Zabbix'de yapılandırılan bilgisayarlar hakkında bilgi Configuration â†’ Hosts mevcuttur.Burada 'Zabbix sunucusu' olarak adlandırılan önceden tanımlanmış host vardır, ama biz başka ekleyerek öğrenmek istiyoruz.
+Zabbix'de yapılandırılan bilgisayarlar hakkında bilgi Configuration -> Hosts mevcuttur.Burada 'Zabbix sunucusu' olarak adlandırılan önceden tanımlanmış host vardır, ama biz başka ekleyerek öğrenmek istiyoruz.
 
 Yeni bir host eklemek için, 'Create' 'e tıklayın. Bu host yapılandırma formu ile bize sunacak.
 
@@ -1091,13 +1091,13 @@ Diğer seçenekler için şimdilik varsayılan uygun olacaktır.
 
 Bittiğinde, 'Add' i tıklatın. Yeni host, host listesinde görünür olmalıdır.
 
-**4.3 New item**
+**4.3 Yeni item**
 
 *İtem Ekleme*
 
-Tüm öğeler ana bilgisayarlar etrafında toplanmıştır. Bu yüzden ögeleri yapılandırmak için **Configuration â†’ Hosts** gideriz ve oluşturduğumuz ögeyi buluruz.
+Tüm öğeler ana bilgisayarlar etrafında toplanmıştır. Bu yüzden ögeleri yapılandırmak için **Configuration -> Hosts** gideriz ve oluşturduğumuz ögeyi buluruz.
 
-Yeni hostun satırında '0' sayısını göstermesi gerekir. Linke tıklayın ve ardından 'Cretae item' tıklayın. Bu bir madde tanımlama formu ile bize sunacak.
+Yeni hostun satırında '0' sayısını göstermesi gerekir. Linke tıklayın ve ardından 'Create item' tıklayın. Bu bir madde tanımlama formu ile bize sunacak.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_item.png?cache=)
 
@@ -1121,11 +1121,11 @@ Bittiğinde, Save 'i tıklatın. Yeni item listesinde görünmesi gerekir. Tam n
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/1.9.7_item_created.png?cache=)
 
-**4.4 New Trigger**
+**4.4 Yeni Trigger**
 
 **Trigger ekleme**
 
-Öge için tetikleyici yapılandırmak amacıyla Configuration-&gt;Host gidin, 'New host' bulun ve yanındaki Trigger tıklatın ve sonra tetiği oluşturun. Bu tetikleyici tanım formu ile bize sunuyor.
+Öge için tetikleyici yapılandırmak amacıyla Configuration->Host gidin, 'New host' bulun ve yanındaki Trigger tıklatın ve sonra tetiği oluşturun. Bu tetikleyici tanım formu ile bize sunuyor.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_trigger.png?cache=)
 
@@ -1145,7 +1145,7 @@ E-mail ayarları
 
 Başlangıçta Zabbix birkaç önceden tanımlanmış bildirim teslimat yöntemleri vardır. E-mail bunlardan biridir.
 
-E-mail ayarlarını yapılandırmak için Administration-&gt; Media types gidin ve Önceden tanımlanmış ortam türleri listesinde E-mail tıklayın.
+E-mail ayarlarını yapılandırmak için Administration->; Media types gidin ve Önceden tanımlanmış ortam türleri listesinde E-mail tıklayın.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/media_types.png?cache=)
 
@@ -1161,7 +1161,7 @@ Hazırsanız Save tıklayın.
 
 New Action
 
-Bildirimleri iletmek Zabbix de en önemli olaylardan biridir. Bu nedenle, kurulum için bir bildirim, Configuration â†’ Actions gidin ve Create Action üzerine tıklayın.
+Bildirimleri iletmek Zabbix de en önemli olaylardan biridir. Bu nedenle, kurulum için bir bildirim, Configuration -> Actions gidin ve Create Action üzerine tıklayın.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_action.png?cache=)
 
@@ -1185,9 +1185,9 @@ Hostu açın ve çalıştırın:
 
 cat /dev/urandom | md5sum
 
-Şimdi â†’ *Monitoring â†’ Latest data* gidin ve 'CPU Load' değerleri artmıştır görüyoruz. 'CPU Load' değeri 3 dakikadır çalışan '2' e gideriz.
+Şimdi *Monitoring ->Latest data* gidin ve 'CPU Load' değerleri artmıştır görüyoruz. 'CPU Load' değeri 3 dakikadır çalışan '2' e gideriz.
 
--   in *Monitoring â†’ Triggers* yanıp sönen 'Problem' durumu ile tetiği görmelisiniz.
+-   in *Monitoring -> Triggers* yanıp sönen 'Problem' durumu ile tetiği görmelisiniz.
 
 -   E-posta da bir sorun bildirim alacaksınız.
 
@@ -1197,7 +1197,7 @@ Bu bölümde şablonun nasıl kurulacağını öğreneceksiniz.
 
 Template Ekleme
 
-Şablonlarla çalışmaya başlamak için, öncelikle bir hesap oluşturmanız gerekir. Bunu yapmak için, Configuration â†’ Templates Create üzerine tıklayın. Bu şablon yapılandırma formu ile bize sunacak.
+Şablonlarla çalışmaya başlamak için, öncelikle bir hesap oluşturmanız gerekir. Bunu yapmak için, Configuration ->Templates Create üzerine tıklayın. Bu şablon yapılandırma formu ile bize sunacak.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_template.png?cache=)
 
@@ -1229,7 +1229,7 @@ Gördüğünüz gibi, şablon var, ama o hiçbir şey tutmaz- hiçbir ürün, te
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/copy_to_template.png?cache=)
 
 -   Copy tıklayın.
-Şimdi Configuration â†’ Template gittiğinizde, 'New Template' içinde yeni bir öğe olmalıdır.
+Şimdi Configuration -> Template gittiğinizde, 'New Template' içinde yeni bir öğe olmalıdır.
 
 **5.Zabbix Cihazı**
 
@@ -1308,7 +1308,7 @@ Varsayılan olarak cihaz sistem saati UTC kullanır. Zaman dilimini değiştirme
 
 cp /usr/share/zoneinfo/Europe/Riga /etc/localtime
 
-2.Zabbix Konfigurasyonu
+2.Zabbix Yapılandırması
 
 Cihaz Zabbix kurulumu aşağıdaki şifreleri ve diğer yapılandırma değişiklikleri vardır:
 
@@ -1348,9 +1348,9 @@ Veritabanı kullanıcı parolasını değiştirmek için aşağıdaki konumlarda
 
 -   Home directory for user **zabbix** is **/var/lib/zabbix**.
 
-2.3 Zabbix Konfigurasyonunda Değişiklikler
+2.3 Zabbix Yapılandırmasındaki Değişiklikler
 
--   Zabbix önyüz için Sunucu adı “Zabbix 2.0 Applianceâ€ olarak ayarlanmış;
+-   Zabbix önyüz için Sunucu adı “Zabbix 2.0 Appliance olarak ayarlanmış;
 
 -   Frontend zaman dilimi Avrupa / Riga, Zabbix home olarak ayarlanmıştır;
 
@@ -1417,7 +1417,7 @@ Zabbix sunucusu aşağıdakilerin desteği ile derlenmiş:
 Zabbix appliance monitoring own web frontend
 ----------------------------------------------
 
-6\. İsimlendirme, Başlatma ve Diğer Scriptler
+6. İsimlendirme, Başlatma ve Diğer Scriptler
 
 Uygun başlatma scriptleri sağlanmaktadır. Zabbix sunucusunu kontrol etmek için, bunlardan herhangi birini kullanabilirsiniz:
 
@@ -1474,7 +1474,7 @@ resize2fs /dev/sda1
 
 Zabbix önyüz olarak bir dizi yapılandırmak için aşağıdakileri yapın:
 
--   *Configuration â†’ Hosts* gidin.
+-   *Configuration -> Hosts* gidin.
 
 -   Create tıklatın.
 
@@ -1722,7 +1722,7 @@ Template Oluşturma
 
 Template oluşturmak için bunları yapın:
 
--   *Configuration â†’ Templates* gidin
+-   *Configuration -> Templates* gidin
 
 -   Create Template tıklayın
 
@@ -1867,7 +1867,7 @@ Yapının her düğümün nitelik durumu vardır. Durum hesaplanır ve seçilen 
 
 Yapılandırma
 
-IT hizmetlerini yapılandırmak için *Configuration â†’ IT services* gidin.
+IT hizmetlerini yapılandırmak için *Configuration -> IT services* gidin.
 
 Bu ekranda size izlenen altyapı bir hiyerarşi inşa edebilirsiniz. Üst düzey ana hizmet 'root' dur. Onlara alt düzey ana hizmet ve daha sonra tek tek düğümlerin ekleyerek aşağıya doğru hiyerarşisi oluşturabilirsiniz.
 
@@ -2026,7 +2026,7 @@ Adım 1
 
 Yeni host uygulaması ekle.
 
-Configuratonâ†’ Hosts gidin , Web izleme için kullanmak istediğiniz hostun yanındaki Applications tıklayın . Uygulama bölümünde Create Application tıklayın.
+Configuration->Hosts gidin , Web izleme için kullanmak istediğiniz hostun yanındaki Applications tıklayın . Uygulama bölümünde Create Application tıklayın.
 
 Zaten uygun bir uygulama varsa, bu adım gerekli değildir. Ayrıca bir yoksa bir ana bilgisayar oluşturmak isteyebilirsiniz.
 
@@ -2195,9 +2195,9 @@ Host export içerir:
 
 Host ithal ve güncel olduğunda, sadece ek şablonları ile bağlantılı olabilir ve herhangi bağlantısını iptal olmaz.
 
-**13.Discovery**
+**13.Keşif**
 
-13.1 Network Discovery
+13.1 Ağ Keşfi
 
 Zabbix etkili ve çok esnek otomatik ağ bulma işlevselliği sunuyor.
 
@@ -2448,7 +2448,7 @@ https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/1.9.7_profi
 
 15.4.1 İzleme
 
-Monitoring â†’ Overview bölümü tetikleyici durumlarını gözden geçirmek ve tek seferde çeşitli bilgisayarlar için verileri karşılaştırmak için izin verir.
+Monitoring -> Overview bölümü tetikleyici durumlarını gözden geçirmek ve tek seferde çeşitli bilgisayarlar için verileri karşılaştırmak için izin verir.
 
 Aşağıdaki ekran görüntüsünde bilgi yatay görüntülenir ve tetik durumlar renkli bloklar olarak görüntülenir.
 
@@ -2475,7 +2475,7 @@ Görüntülenme için, bir ana makine grubunu (veya tüm gruplar) ve verileri g�
 
 15.4.3 Reports
 
-*Reports â†’ Status* anahtar sistemi verilerinin özeti görüntülenir.
+*Reports -> Status* anahtar sistemi verilerinin özeti görüntülenir.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/report_status.png?cache=)
 
@@ -2509,6 +2509,7 @@ Kişiler ve özellikleri aramak mümkündür:
 
 
 **16.KAYNAKÇA**
+
 [kaynakça1](https://www.zabbix.com/documentation/2.0/manual)
 
 [kaynakça2](http://www.akindemircan.com/2015/12/zabbix-yaplandrma.html)
