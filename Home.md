@@ -1644,14 +1644,6 @@ Yapılandırma
 > UserParameter=key\[\*\],command
 
 ---------------------------------------------------------------------------------------------------------------------------------------
-**Parameter**   **Description**
---------------- -----------------------------------------------------------------------------------------------------------------------
-Key                       Unique item key. The \[\*\] defines that this key accepts parameters within the brackets.\
-		          Parameters are given when configuring the item.
-
-
-Command                   Command to be executed to evaluate value of the key.Use positional references $1…$9 to refer to the respective parameter in the item key. Zabbix parses the parameters enclosed in [ ] of the item key and substitutes $1,…,$9 in the command accordingly. $0 will be substituted by the original command (prior to expansion of $0,…,$9) to be run.
----------------------------------------------------------------------------------------------------------------------------------------
 
 6.3 Tetikleyiciler
 
