@@ -40,7 +40,7 @@
 
 **Yapı**
 
-Bu Zabbix kÄ±lavuzunun içeriği belli konularda kolay erişim sağlamak için bölümlere ve alt bölümlere ayrılmaktadır.
+Bu Zabbix kılavuzunun içeriği belli konularda kolay erişim sağlamak için bölümlere ve alt bölümlere ayrılmaktadır.
 
 İlgili konulara yönlendiğinizde, alt ve tek tek sayfaları dahil tam içeriğini ortaya çıkarmak için bölüm klasörleri genişlettiğinizden emin olun.
 
@@ -886,6 +886,7 @@ Tarayıcınızda Zabbix URL: http: // &lt;server\_ip\_or\_name&gt; / Zabbix aç�
 Önyüz kurulum sihirbazının ilk ekranını göreceksiniz.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_1.png?cache=)
+
 Tüm yazılım önkoşulları yerine getirildiğinden emin olun.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_2.png?cache=)
@@ -893,12 +894,15 @@ Tüm yazılım önkoşulları yerine getirildiğinden emin olun.
 Veritabanına bağlanmak için ayrıntıları girin. Zabbix veritabanı zaten oluşturulması gerekir.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_3.png?cache=)
+
 Zabbix sunucu ayrıntılarını girin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_4.png?cache=)
+
 Ayarlarının bir özetini gözden geçirin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_5.png?cache=)
+
 Yapılandırma dosyasını indirin ve conf / dizini altındaki yerleştirin.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_6.png?cache=)
@@ -908,6 +912,7 @@ Yapılandırma dosyasını indirin ve conf / dizini altındaki yerleştirin.
 Kurulumu bitirme
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/installation/install_7.png?cache=)
+
 Zabbix önyüz hazır! Varsayılan kullanıcı adı admin, şifre zabbix .
 
 **3.5 Yükseltme Prosedürü**
@@ -942,7 +947,7 @@ Zabbix sunucusu veritabanını otomatik olarak yükseltir.
 
 Sunucuyu başlamadan önce:
 
--   veritabanının kullanıcı yeterli izinleri (dizin damla, dizin oluşturmak, Tablo bırakma, tablo oluşturmak) olduğundan emin olun.
+-   Veritabanının kullanıcı yeterli izinleri (dizin damla, dizin oluşturmak, Tablo bırakma, tablo oluşturmak) olduğundan emin olun.
 
 -   Yeterli boş disk alanı olduğundan emin olun.
 
@@ -1121,7 +1126,9 @@ Bittiğinde, Save 'i tıklatın. Yeni item listesinde görünmesi gerekir. Tam n
 **Trigger ekleme**
 
 Öge için tetikleyici yapılandırmak amacıyla Configuration-&gt;Host gidin, 'New host' bulun ve yanındaki Trigger tıklatın ve sonra tetiği oluşturun. Bu tetikleyici tanım formu ile bize sunuyor.
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_trigger.png?cache=)
+
 Tetikleyici için gerekli bilgiler:
 
 Name:
@@ -1193,6 +1200,7 @@ Template Ekleme
 Şablonlarla çalışmaya başlamak için, öncelikle bir hesap oluşturmanız gerekir. Bunu yapmak için, Configuration â†’ Templates Create üzerine tıklayın. Bu şablon yapılandırma formu ile bize sunacak.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/quickstart/new_template.png?cache=)
+
 Gerekli parametreler:
 
 Template Name:\
@@ -1506,18 +1514,17 @@ Host sekmesi genel host özelliklerini içerir:
 
 *Monitored by proxy*    The host can be monitored either by Zabbix server or one of Zabbix proxies:\
 			(no proxy) - host is monitored by Zabbix server\
-			Proxy name - host is monitored by Zabbix proxy “Proxy nameâ€
+			Proxy name - host is monitored by Zabbix proxy "Proxy name"
 
 *Status*                Host status:\
-			Monitored - Host is active, ready to be monitored\
-			Not monitored - Host is not active, thus not monitored
+			Monitored - Host is active, ready to be monitored\ Not monitored - Host is not active, thus not monitored
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Host grubu yapılandırması
 
 Zabbix önyüzde host grubu yapılandırmak için aşağıdakileri yapın:
 
--   *Configuration â†’ Host Groups* gidin.
+-   Configuration -> Host Groups gidin.
 
 -   Create tıklatın.
 
@@ -1552,7 +1559,7 @@ Bazı host kitle güncelleme için aşağıdakileri yapın:
 
 Zabbix önyüz bir öğeyi oluşturmak için aşağıdakileri yapın:
 
--   Configurationâ†’ Hosts git.
+-   Configurations-> Hosts git.
 
 -   Host satırında Öğelere tıklayın.
 
@@ -1626,10 +1633,7 @@ Yapılandırma
 **Key**         Unique item key. The \[\*\] defines that this key accepts parameters within the brackets.\
 		Parameters are given when configuring the item.
 
-**Command**     Command to be executed to evaluate value of the key.\
-		Use positional references \$1â€¦\$9 to refer to the respective parameter in the item key.\
-		Zabbix parses the parameters enclosed in \[ \] of the item key and substitutes \$1,â€¦,\$9 in the command accordingly.\
-		\$0 will be substituted by the original command (prior to expansion of \$0,â€¦,\$9) to be run.
+**Command**    Command to be executed to evaluate value of the key.Use positional references $1…$9 to refer to the respective parameter in the item key. Zabbix parses the parameters enclosed in [ ] of the item key and substitutes $1,…,$9 in the command accordingly. $0 will be substituted by the original command (prior to expansion of $0,…,$9) to be run.
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 6.3 Tetikleyiciler
@@ -1647,7 +1651,7 @@ Tetikleyici Yapılandırması
 
 Bir tetikleyici yapılandırmak için aşağıdakileri yapın:
 
--   Configurationâ†’ Hosts gidin
+-   Configurations-> Hosts gidin
 
 -   Host satırındaki Tetikleyicileri tıklayın
 
@@ -1753,7 +1757,7 @@ Kullanıcı Yapılandırması
 
 Kulanıcı yapılandırması için:
 
--   Administration-&gt;Users gidin
+-   Administrations->Users gidin
 
 -   Users seçin
 
@@ -1932,7 +1936,7 @@ Bir web senaryo oluşturmanın ilk adımı uygun bir uygulama yaratıyor. Web se
 
 Sonra, bir web senaryo yapılandırmak için:
 
--   *Configuration â†’ Web* gidin.
+-   Configuration->Web gidin.
 
 -   Create scenario tıklayın.
 
@@ -2032,7 +2036,7 @@ Yeni bir web senaryosunu ekleyin.
 
 Zabbix web arayüzü izlemek için bir senaryo katacak. Ve senaryo bir dizi adım çalıştıracak.
 
-Configuration-&gt;Web gidin, Create Scenario tıklayın.
+Configuration->Web gidin, Create Scenario tıklayın.
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_monitoring/new_scenario.png?cache=)
 
@@ -2046,7 +2050,7 @@ Adım 4
 
 Bitmiş web izleme senaryosunu kaydedin.
 
-Uygulamalar ve bağlantılı senaryolar listesi Monitoring â†’ Web görünecektir:
+Uygulamalar ve bağlantılı senaryolar listesi Monitoring -> Web görünecektir:
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_monitoring/web_checks.png?cache=)
 
@@ -2058,7 +2062,7 @@ Daha ayrıntılı istatistikleri görmek için senaryo adını tıklayın:
 
 Zabbix ana bilgisayarlar ve ana makine grupları için bakım sürelerini tanımlayabilirsiniz. İki bakım türü vardır - veri toplama ve hiçbir veri toplama.
 
-Host bakım sırasında bildirim almayı atlamak için eylemler varsayılan eylem koşulu tarafından yapılandırılmalıdır 'Maintenance status = not in “maintenanceâ€' - o zaman bakım sırasında sorun bildirimi almak gerekir. Sorun bakım sırasında olur ve çözülmediği takdirde bakım dönemi sona erdikten sonra, bir uyarı oluşturulur.
+Host bakım sırasında bildirim almayı atlamak için eylemler varsayılan eylem koşulu tarafından yapılandırılmalıdır 'Maintenance status = not in maintenance' - o zaman bakım sırasında sorun bildirimi almak gerekir. Sorun bakım sırasında olur ve çözülmediği takdirde bakım dönemi sona erdikten sonra, bir uyarı oluşturulur.
 
 Zabbix sunucu bakımı sırasında çalıştırıyor olmanız gerekir. Zamanlayıcı işlemleri her dakikanın 0 saniyesinde bakım için host durumuna geçiş için sorumludur. Proxy her zaman ne olursa olsun , veri toplayacaktır. 'Hiçbir veri toplama' ayarlanırsa verileri daha sonra sunucu tarafından göz ardı edilir.
 
@@ -2066,7 +2070,7 @@ Yapılandırma
 
 Bir bakım süresini yapılandırmak için:
 
--   Confguration-&gt;Maintaneance gidin.
+-   Confguration->Maintaneance gidin.
 
 -   Create Maintaneance tıklayın.
 
@@ -2103,7 +2107,7 @@ Zabbix önyüz karmaşık düzenli ifadeler testleri için gelişmiş bir editö
 
 Global regular expression oluşturmak için:
 
--   *Administration â†’ General gidin*
+-   *Administration -> General gidin*
 
 -   *Regular expressions seçin*
 
@@ -2113,11 +2117,11 @@ Global regular expression oluşturmak için:
 
 Düzenli ifade adını ayarlayın. Herhangi bir Unicode karakter adı verilir.
 
-**11.Event Acknownlegment**
+**11.OLAY ONAYLAMA**
 
 Acknowledgment ekranı
 
-Problemlerin onay durumu *Monitoring â†’ Events görüntülenir.*
+Problemlerin onay durumu *Monitoring -> Events görüntülenir.*
 
 Ack sütunu içeren ya 'evet' ya da 'Hayır', sırasıyla bir kabul ya da onaylanmayan sorunu gösteren olarak görüntülenir. Bir 'evet' de bugüne kadar sorunun yorumların sayısını gösteren, parantez içinde onunla bir sayı olarak gösterilebilir.
 
@@ -2125,7 +2129,7 @@ Her ikisi de 'Evet' ve 'Hayır' bağlantıları vardır. Tıklanınca onay ekran
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/acknowledges/ack.png?cache=)
 
-**12.Configuration export/import**
+**12.Yapılandırma export/import**
 
 Zabbix export/import işlevselliği sayesinde bir Zabbix sistemi ve diğeri arasındaki çeşitli yapılandırma varlıkları arasındaki alışverişi yapar.
 
@@ -2223,7 +2227,7 @@ Network discovery yapılandırma
 
 Host ve hizmetlerini keşfetmek için Zabbix tarafından kullanılan bir ağ bulma kuralı yapılandırmak için:
 
--   Configuration-&gt;Discovery gidin.
+-   Configuration->Discovery gidin.
 
 -   Create Rule tıklayın
 
@@ -2239,7 +2243,7 @@ Sunucu izlemeye başladığında, aktif Zabbix agent auto registration izin verm
 
 Yapılandırma
 
-Configuration-&gt;Actions gidin, *Auto registration* seçin.
+Configuration->Actions gidin, *Auto registration* seçin.
 
 -   Eylem sekmesinde, bir eylem adı vermek
 
@@ -2323,9 +2327,10 @@ Yapılandırma
 
 Proxy ekleme
 
--   *Administration â†’ DM gidin*
+-   *Administration -> DM gidin*
 
 -   *Create proxy tıklayın.*
+
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/distributed_monitoring/proxy.png?cache=)
 
 --------------------------------------------------------------------------------------------------------------------------------
@@ -2418,7 +2423,7 @@ define('ZBX\_DENY\_GUI\_ACCESS',1);
   **Parameter**                     **Details**
   --------------------------------- -----------------------------------------------------------------------------------
   **ZBX\_DENY\_GUI\_ACCESS**        Enable maintenance mode:\
-                                    1 â€“ maintenance mode is enabled, disabled otherwise
+                                    1 - maintenance mode is enabled, disabled otherwise
 
   **ZBX\_GUI\_ACCESS\_IP\_RANGE**   Connections from these IP addresses will be allowed during the maintenance mode.\
                                     For example:\
@@ -2451,14 +2456,15 @@ Aşağıdaki ekran görüntüsünde bilgi yatay görüntülenir ve tetik durumla
 
 Bir sonraki ekran görüntüsünde bilgi dikey olarak görüntülenir ve veriler görüntülenir:
 
-https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview1.png?cache=
+![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview1.png?cache=)
+
 Hem tetik blokları hem de veri öğeleri bağlantılar olarak gösterilir. Bir tetikleyici blok üzerine tıklarsanız tetikleyici olay ve son değerler listesine erişebilirsiniz. Veri parçası üzerinde tıklarsanız önceden tanımlanmış süre veya 500 son değer için bazı grafikler erişebilirsiniz:
 
 ![](https://www.zabbix.com/documentation/2.4/_media/manual/web_interface/overview_links1.png?cache=)
 
 15.4.2 Inventory
 
-*Inventory â†’ Overview bölümü* host envanter verilerinin genel bakış yollarını sağlar.
+*Inventory -> Overview bölümü* host envanter verilerinin genel bakış yollarını sağlar.
 
 Görüntülenme için, bir ana makine grubunu (veya tüm gruplar) ve verileri görüntülemek için envanter alanı seçin. Seçilen alanın her giriş tekabül host sayısı görüntülenir.
 
@@ -2504,9 +2510,13 @@ Kişiler ve özellikleri aramak mümkündür:
 
 **16.KAYNAKÇA**
 [kaynakça1](https://www.zabbix.com/documentation/2.0/manual)
+
 [kaynakça2](http://www.akindemircan.com/2015/12/zabbix-yaplandrma.html)
+
 [kaynakça3](https://www.howtoforge.com/zabbix_network_monitoring)
+
 [kaynakça4](https://www.digitalocean.com/community/tutorials/how-to-install-zabbix-on-ubuntu-configure-it-to-monitor-multiple-vps-servers)
+
 [kaynakça5](http://www.orkunkaraduman.com/zabbix-agent-2-4-kurulumu-ubuntu.html)
 
   
